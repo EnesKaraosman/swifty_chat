@@ -24,7 +24,7 @@ dependencies:
   flutter_animate: ^4.5.0
 
   # https://pub.dev/packages/flutter_widget_from_html_core
-  flutter_widget_from_html_core: ^0.17.4
+  flutter_widget_from_html_core: ^0.18.0
 
   # https://pub.dev/packages/jiffy
   jiffy: ^6.4.5
